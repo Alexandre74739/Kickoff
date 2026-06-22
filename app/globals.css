@@ -1,26 +1,53 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --brand: #00FF9C;
+  --brand-dim: #00CC7A;
+  --surface: #0E0E0E;
+  --surface-2: #161616;
+  --surface-3: #1E1E1E;
+  --surface-4: #262626;
+  --offwhite: #F4F4F9;
+  --muted: #6B7280;
+  --muted-2: #4B5563;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-brand: var(--brand);
+  --color-brand-dim: var(--brand-dim);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-surface-4: var(--surface-4);
+  --color-offwhite: var(--offwhite);
+  --color-muted: var(--muted);
+  --color-muted-2: var(--muted-2);
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--surface);
+  color: var(--offwhite);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.dot-grid {
+  background-image: radial-gradient(circle, rgba(0, 255, 156, 0.12) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.green-glow {
+  box-shadow: 0 0 40px rgba(0, 255, 156, 0.12), 0 0 80px rgba(0, 255, 156, 0.06);
+}
+
+.green-border {
+  border: 1px solid rgba(0, 255, 156, 0.25);
 }
